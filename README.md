@@ -4,7 +4,7 @@ Bu repo, **Logisim (v2.7.1)** üzerinde tasarlanmış 8-bit dijital mikroişlemc
 
 ## Genel CPU Görünümü
 
-![CPU Genel Görünüm](images/CPU.png)
+![CPU Genel Görünüm](%C4%B0mages/CPU.png)
 
 ## Bileşenler ve Ne İşe Yararlar?
 
